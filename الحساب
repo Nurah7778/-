@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>مشروع تقنية رقمية</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f5f5f5;
+            font-family: Arial, sans-serif;
+            direction: rtl;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .heart {
+            font-size: 110px;
+            color: red;
+        }
+
+        .text {
+            font-size: 26px;
+            margin-top: 10px;
+        }
+
+        .name {
+            font-size: 22px;
+            margin-top: 6px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="heart">❤️</div>
+        <div class="text">أحب الحاسب</div>
+        <div class="name">نوره هادي مبارك</div>
+    </div>
+
+</body>
+</html>
